@@ -1,2 +1,2 @@
-requirments: pandas
-             plotly
+requirments: pandas library
+             plotly library
